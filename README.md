@@ -47,8 +47,8 @@ Show all this data using Appropriate Charts.
 13.	Add a Q&A for increasing interactivity of the report.
 14.	Create a Drill Through report from a Map of Total Sales in each country to the Sales Managers’ individual sales in those countries.
 15.	Beautify the report using colours, themes, buttons, borders, shadows and more.
-16.	To present the sales data to stakeholders, create a Slideshow using Bookmarks: a bookmark for each Sales Team.
-17.	Many of your report viewers will see the report on their mobile. Create a compelling Mobile View for them: it should only include the top 4-5 visuals per page.
+16.	To present the sales data to stakeholders, create a Slideshow using Bookmarks (a bookmark for each Sales team).
+17.	Many of your report viewers will see the report on their mobile. Create a compelling Mobile View for them. It should only include the top 4-5 visuals per page.
 18.	Create roles for all Sales teams for row level security. Each sales team must view the data only for their team and only for the POCs whose Sales Target was not met.
 19.	Create an Admin role: who can see all the data corresponding to all teams.
 20.	Save and share the PBIX file.
@@ -113,7 +113,7 @@ SUMMARIZE('Sales Targets','Sales Targets'[Sales Manager],
 "% Target Completion", SUM('Sales Targets'[Sales_By_POC])/SUM('Sales Targets'[2023 Sales Target]))
 
 ### Dashboard Creation
-1. Data Model: In Model View, tables were already connected in Power BI as follows: Sales Target to Orders Table via one to many relationship and Customers to Orders Table via one to many relationship because one sales manager can have multiple orders and one customer can place multiple orders.
+1. Data Model: In Model View, tables were already connected in Power BI as follows: Sales Targets to Orders Table via one to many relationship and Customers to Orders Table via one to many relationship because one sales manager can have multiple orders and one customer can place multiple orders.
 2. In Sales Target table, we created Sales by POC column by using calculate function to sum up the orders value wherein sales POC was matched in Sales Target and Orders table by using filter function. (DAX)
 3. Then, in Sales Target table, we created a bucket column for target not met, target met and exceeded target by using switch statement as there were multiple conditions to state true by comparing Sales By POC to Sales Target value. (DAX)
 4. Plotted a pie chart to visualize the target bucket with count of values which concludes that there are not any targets that met, targets were not met with a count of 37(40.22%) or the targets were exceeded with a count of 55(59.78%).
