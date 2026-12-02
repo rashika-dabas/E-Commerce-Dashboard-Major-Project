@@ -144,19 +144,23 @@ For % Target Completion column, under Column Tools, select Format as Percentage.
 23.	For roles, go to Modeling tab and select Manage roles. Add a role and its respective rules based on particular table's column value.
 
 ## Key Insights
-* **Insight 1:** There are not any targets that met, targets were not met with a count of 37(40.22%) or the targets were exceeded with a count of 55(59.78%).
-* **Insight 2:** Alpha team has the highest sales of 3.7M.
-* **Insight 3:** Noah Meier had the highest Sale, and was able to achieve the sales 108% approx. of the target and exceeded the target by 8% approx.
-* **Insight 4:** Valarie Nelson (SALES POC) was behind the target by $223,165.
-* **Insight 5:** Benjamin Chen in Austria, Germany, Singapore & Switzerland AND Noah Meier in Australia, Denmark, Finland, France, India, Ireland, Italy, Norway, Spain & USA as the most successful sales manager.
-* **Insight 6:** February & November were the best for the company from sales standpoint because these months only have the higher order value amongst the months.
-* **Insight 7:** It was founded that SPAIN has the highest average of order values even with less count of orders.
-* **Insight 8:** We have an overall 41.88% of customer’s who didn’t ordered (calculated as total customers - customers ordered divided by total customers). In which category E has the highest percentage due to high pricing, lack of product information or complicated logistics. If we speak of any particular gender so category E has the equal distribution and rest categories shares a nominal difference.
-* **Insight 9:** In Major Countries it was found that APP source was majorly used
-* **Insight 10:** Customer category A is of 42.31% males, category B is of 39.42% males & category C is of 18.27% males.
-* **Insight 11:** Customer category D is youngest on average as 53.03 years.
-* **Insight 12:** Customer Category D has the highest count of Sales POC of 119 from delta team.
-* **Insight 13:** Customer category D has done the highest sales value of 31,03,650.
+1. No POC exactly met its target: 59.78% (55) exceeded it and 40.22% (37) fell short.
+2. Alpha team leads all teams with the highest sales at 3.7M.
+3. Valarie Nelson (Sales POC) fell short of target by $223,165, the largest gap.
+4. Noah Meier had the highest sales and the highest target, achieving about 108% of it (about 8% above target).
+5. Benjamin Chen is the top manager in Austria, Germany, Singapore and Switzerland, while Noah Meier leads in Australia, Denmark, Finland, France, India, Ireland, Italy, Norway, Spain and the USA.
+6. February and November are the strongest months, with the highest order values.
+7. The USA is the strongest market, with frequent orders but Spain has high average order value, which points to bulk and high-end buying.
+8. 41.88% of customers did not order, with Category E highest (possibly due to pricing, limited product information or logistics) and gender split being fairly even across all categories.
+9. The App is the leading order source across countries.
+10. Customer category A has maximum male customers in India.
+11. Category D customers are the youngest, with an average age of 53.03 years.
+12. Category D generates the highest sales value at 3,103,650.
+13. Category D has the most Sales POCs (119) within Delta team.
+
+Drilling through from the country map to the matrix shows each sales manager’s sales within that country.
+
+Also, you can check the currency in Power BI by looking at the column’s format under Column tools, or at the source data’s currency field.
 
 ## Key Performance Indicators
 * **Indicator 1:** Overall Actual Sales is 12.28M (sum of order value).
