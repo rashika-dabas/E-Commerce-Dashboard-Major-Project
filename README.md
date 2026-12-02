@@ -129,7 +129,7 @@ For % Target Completion column, under Column Tools, select Format as Percentage.
 8. By Combination Chart (Line & Clustered Column), we can conclude that Noah Meier had the highest sales, and was able to achieve the sales 108% approx. of the target and exceeded the target by 8% approx.
 9. As we plotted the matrix for finding the most successful sales manager in each country on the basis of sales values, count of orders and customers, we found Benjamin Chen in Austria, Germany, Singapore & Switzerland AND Noah Meier in Australia, Denmark, Finland, France, India, Ireland, Italy, Norway, Spain & USA as the most successful sales manager.
 10. As we plotted line chart to understand the orders pattern, we found that February & November were the best for the company from sales standpoint because these months only have the higher order value amongst all months.
-11. In map, bubble size represents the count of order ID and tooltips represents the average order value. According to this chart, the largest country found is USA as it has most profitable and high performing markets. However, it was found that SPAIN has the highest average order value even with less number of orders. Customers here purchase frequently and are comfortable making high-end or bulk purchases.
+11. In map, bubble size represents the count of order ID and tooltips represents the average order value. According to this chart, the largest country found is USA as it has most profitable and high performing markets. However, it was found that SPAIN has the highest average order value even with less number of orders. Customers here purchase frequently and are comfortable making high-end or bulk purchases. Add conditional formatting for bubble color to highlight orders with average order value <= 5000 in pink and >= 5000 in green using fx button under Format Visual -> Visual tab -> Bubbles -> Colors.
 12. By funnel chart, we can conclude that in all categories and considering both genders, out of overall 41.88% of customer’s who didn’t order, category E has the highest percentage due to high pricing, lack of product information or complicated logistics. If we speak of any particular gender, category E has the equal distribution and rest categories share a nominal difference.
 13.	By stacked column chart visual, we can conclude that the App is the order source from where the most customer orders occur across various countries.
 14.	From pie chart, we can say that customer category A has maximum male customers in India.
@@ -161,6 +161,8 @@ For % Target Completion column, under Column Tools, select Format as Percentage.
 Drilling through from the country map to the matrix shows each sales manager’s sales within that country.
 
 Also, you can check the currency in Power BI by looking at the column’s format under Column tools, or at the source data’s currency field.
+
+Note - To show insight in a visual, under Format Visual -> General tab -> Tooltips -> Options, select Report type and then add insight in sentence template (chart-specific tooltips is optional to be turned on in such case).
 
 ## Key Performance Indicators
 * **Indicator 1:** Overall Actual Sales is 12.28M (sum of order value).
