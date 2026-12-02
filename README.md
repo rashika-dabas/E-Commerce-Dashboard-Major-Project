@@ -148,6 +148,8 @@ For % Target Completion column, under Column Tools, select Format as Percentage.
 a. Set Up the Tooltip Page: Click blank space on the canvas/page (having insights), open the Format pane and expand Canvas settings. Set Type to Tooltip. In the Page information section, turn on Allow use as tooltip if it is not already enabled. Right-click the tooltip page tab and select Hide page.
 b. Connect the Tooltip to Eye Icon card: Return to main Dashboard page and select the card. Open the Format section of the Visualizations pane and expand Tooltips. Set Type to Report page and select your tooltip page from the Page dropdown. Hover over the card to test how the tooltip works.
 
+![Project Dashboard](dashboard.png)
+
 ## Key Insights
 1. No POC exactly met its target: 59.78% (55) exceeded it and 40.22% (37) fell short.
 2. Alpha team leads all teams with the highest sales at 3.7M.
