@@ -159,7 +159,7 @@ For % Target Completion column, under Column Tools, select Format as Percentage.
 * **Insight 13:** Customer category D has done the highest sales value of 31,03,650.
 
 ## Key Performance Indicators
-* **Indicator 1:** Overall Actual Sales is 12.28M (sum of order value)
-* **Indicator 2:** Total Sales Target were 12.81M  (sum of 2023 sales target)
-* **Indicator 3:** Target Achievement % was 95.83% (total sales divided by total target)
-* **Indicator 4:** Average Shortfall was 21.07K (sales target - sales by POC from filtered data of target not met)
+* **Indicator 1:** Overall Actual Sales is 12.28M (sum of order value).
+* **Indicator 2:** Total Sales Target was 12.81M  (sum of 2023 sales target).
+* **Indicator 3:** Target Achievement % was 95.83% (overall actual sales divided by total sales target).
+* **Indicator 4:** Average Shortfall was 21.70K (average of sales target - sales by POC from filtered data of target not met).
