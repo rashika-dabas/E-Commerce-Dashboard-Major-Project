@@ -116,23 +116,32 @@ SUMMARIZE('Sales Targets','Sales Targets'[Sales Manager],
 "Total Target", SUM('Sales Targets'[2023 Sales Target]), 
 "% Target Completion", SUM('Sales Targets'[Sales_By_POC])/SUM('Sales Targets'[2023 Sales Target]))
 
-### Dashboard Creation
+For % Target Completion column, under Column Tools, select Format as Percentage.
+
+### Further Steps
 1. Data Model: In Model View, tables were already connected in Power BI as follows: Sales Targets to Orders Table via one to many relationship and Customers to Orders Table via one to many relationship because one sales manager can have multiple orders and one customer can place multiple orders.
 2. In Sales Target table, we created Sales by POC column by using calculate function to sum up the orders value wherein sales POC was matched in Sales Target and Orders table by using filter function. (DAX)
 3. Then, in Sales Target table, we created a bucket column for target not met, target met and exceeded target by using switch statement as there were multiple conditions to state true by comparing Sales By POC to Sales Target value. (DAX)
-4. Plotted a pie chart to visualize the target bucket with count of values which concludes that there are not any targets that met, targets were not met with a count of 37(40.22%) or the targets were exceeded with a count of 55(59.78%).
-5. Plotted a column chart to visualize the total sales of each sales team and this concludes that Alpha team has the highest sales of 3.7M.
-6. Sales Manager Target Completion table was created with columns as Sales Manager, Total Sales (sum of sales by POC), Total Target (sum of sales target), % Target Completion ([total sales/total target]*100)
-7. By Clustered Column chart visual you can see Valarie Nelson (SALES POC) was behind the target by $223,165.
-8. By Combination Chart (Line & Column) we can conclude that Noah Meier had the highest Sale, and was able to achieve the sales 108% approx. of the target and exceeded the target by 8% approx.
-9. As we plotted the matrix for finding the most successful sales manager in each country the results are on the basis of sales values, count of orders and customers we found Benjamin Chen in Austria, Germany, Singapore & Switzerland AND Noah Meier in Australia, Denmark, Finland, France, India, Ireland, Italy, Norway, Spain & USA as the most successful sales manager.
-10. As we plotted line chart to understand the orders pattern, we found that February & November were the best for the company from sales standpoint because these months only have the higher order value amongst the months.
-11. In map Bubble size represents the count of order ID and color intensity represents the average order value, so according to this the fared country found is USA as it has most profitable and high performing markets. Customers here purchase frequently and are comfortable making high-ticket or bulk purchases.
-12. By matrix visual we can conclude that in all categories and considering both genders we have an overall 41.88% of customer’s who didn’t ordered (calculated as total customers - customers ordered divided by total customers). In which category E has the highest percentage due to high pricing, lack of product information or complicated logistics. If we speak of any particular gender so category E has the equal distribution and rest categories shares a nominal difference.
-13.	By stacked column chart visual we can conclude that the APP is the order source from where the mostly customer orders across various countries.
-14.	In pie chart we can say that customer category A is of 42.31% males, category B is of 39.42% males & category C is of 18.27% males.
-15.	By line chart visual we can say that customer category D is youngest on average as 53.03 years.
-16.	By column chart visual it is founded that customer category D has done the highest sales value of 3103650. (Doubt on currency/ how to check that)7.	By Bar chart visual we can conclude that Category D has the highest count of Sales POC of 119 from delta team.
+4. Plotted a pie chart to visualize the target bucket with count of values which concludes that there are not any targets that were just met, targets were not met with a count of 37(40.22%) POCs or the targets were exceeded with a count of 55(59.78%) POCs.
+5. Plotted a column chart to visualize the total sales of each sales team and this concludes that Alpha team has the highest sales target of 3.7M.
+6. By Clustered column chart visual, you can see Valarie Nelson (SALES POC) was behind the target by $223,165.
+7. Sales Manager Target Completion table was created with columns as Sales Manager, Total Sales (sum of sales by POC), Total Target (sum of sales target), % Target Completion (total sales/total target). (DAX)
+8. By Combination Chart (Line & Clustered Column), we can conclude that Noah Meier had the highest sales, and was able to achieve the sales 108% approx. of the target and exceeded the target by 8% approx.
+9. As we plotted the matrix for finding the most successful sales manager in each country on the basis of sales values, count of orders and customers, we found Benjamin Chen in Austria, Germany, Singapore & Switzerland AND Noah Meier in Australia, Denmark, Finland, France, India, Ireland, Italy, Norway, Spain & USA as the most successful sales manager.
+10. As we plotted line chart to understand the orders pattern, we found that February & November were the best for the company from sales standpoint because these months only have the higher order value amongst all months.
+11. In map, bubble size represents the count of order ID and tooltips represents the average order value. According to this chart, the largest country found is USA as it has most profitable and high performing markets. However, it was found that SPAIN has the highest average order value even with less number of orders. Customers here purchase frequently and are comfortable making high-end or bulk purchases.
+12. By funnel chart, we can conclude that in all categories and considering both genders, out of overall 41.88% of customer’s who didn’t order, category E has the highest percentage due to high pricing, lack of product information or complicated logistics. If we speak of any particular gender, category E has the equal distribution and rest categories share a nominal difference.
+13.	By stacked column chart visual, we can conclude that the App is the order source from where the most customer orders occur across various countries.
+14.	From pie chart, we can say that customer category A has maximum male customers in India.
+15.	By area chart visual, we can say that customer category D is youngest on average as 53.03 years.
+16.	By column chart visual, it is found that customer category D has achieved the highest sales of 31,03,650.
+17.	By Bar chart visual, we can conclude that Category D has the maximum count of Sales POC of 119 within delta team.
+18.	We then Created a page 'Sales Targets' using import KPIs, button slicers and list slicer.
+19.	For Q&A features, visual as well as button in Insert tab are deprecated and replaced by Copilot.
+20.	To create a drill across report, create a page for country wise sales manager's sales and then scroll down in Visualizations pane, to enable Cross-report drill through for Customer Country data field. (Keep all countries selected) Then, go to map, hover over a particular country and then select Drill through to reach this new page.
+21.	For bookmarks, go to View tab, click Bookmarks and then in Bookmarks pane, add one for each team by select a particular team in Dashboard. Use view option to preview as slideshow.
+22.	Switch to mobile view for a particular page and create an optimized view for mobile users by limiting visuals so that relevant visuals are shown.
+23.	For roles, go to Modeling tab and select Manage roles. Add a role and its respective rules based on particular table's column value.
 
 ## Key Insights
 * **Insight 1:** There are not any targets that met, targets were not met with a count of 37(40.22%) or the targets were exceeded with a count of 55(59.78%).
