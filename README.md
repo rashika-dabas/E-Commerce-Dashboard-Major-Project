@@ -86,7 +86,11 @@ VAR CustomersOrdered =
 VAR CustomerDidNotOrder = 
   TotalCustomers - CustomersOrdered
 RETURN
-  DIVIDE(CustomerDidNotOrder, TotalCustomers,0)
+  DIVIDE(CustomerDidNotOrder, TotalCustomers, 0)
+
+0 => alternate result
+
+Under Measure Tools, select Format as Percentage.
 
 In Sales Targets table,
 
@@ -101,8 +105,8 @@ Create these 3 new columns.
 
 Also, create these 2 measures.
 
-* Target Achievement % = DIVIDE(SUM(Orders[Order Value]),SUM('Sales Targets'[2023 Sales Target])) * 100
-* Average Shortfall = averagex(filter('Sales Targets','Sales Targets'[Target_Bucket]="Target not met"),'Sales Targets'[2023 Sales Target]-'Sales Targets'[Sales_By_POC])
+* Target Achievement % = DIVIDE(SUM(Orders[Order Value]), SUM('Sales Targets'[2023 Sales Target])) Under Measure Tools, select Format as Percentage.
+* Average Shortfall = AVERAGEX(filter('Sales Targets', 'Sales Targets'[Target_Bucket] = "Target not met"), 'Sales Targets'[2023 Sales Target] - 'Sales Targets'[Sales_By_POC])
 
 Create a new table as follows:
 
