@@ -67,7 +67,7 @@ Show all this data using Appropriate Charts.
 In Customers,
 * Eye Icon = " 👁 "
 * Create a new column as follows:
-Gender Image =
+Gender Image URL =
 IF(
     'Customers'[Gender] = "M",
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkPCUtgW-Rb_artTzuWD0zKFiNPcCR-Ld-k4sxl9dd-Q&s=10",
@@ -122,26 +122,31 @@ For % Target Completion column, under Column Tools, select Format as Percentage.
 1. Data Model: In Model View, tables were already connected in Power BI as follows: Sales Targets to Orders Table via one to many relationship and Customers to Orders Table via one to many relationship because one sales manager can have multiple orders and one customer can place multiple orders.
 2. In Sales Target table, we created Sales by POC column by using calculate function to sum up the orders value wherein sales POC was matched in Sales Target and Orders table by using filter function. (DAX)
 3. Then, in Sales Target table, we created a bucket column for target not met, target met and exceeded target by using switch statement as there were multiple conditions to state true by comparing Sales By POC to Sales Target value. (DAX)
-4. Plotted a pie chart to visualize the target bucket with count of values which concludes that there are not any targets that were just met, targets were not met with a count of 37(40.22%) POCs or the targets were exceeded with a count of 55(59.78%) POCs.
-5. Plotted a column chart to visualize the total sales of each sales team and this concludes that Alpha team has the highest sales target of 3.7M.
-6. By Clustered column chart visual, you can see Valarie Nelson (SALES POC) was behind the target by $223,165.
-7. Sales Manager Target Completion table was created with columns as Sales Manager, Total Sales (sum of sales by POC), Total Target (sum of sales target), % Target Completion (total sales/total target). (DAX)
-8. By Combination Chart (Line & Clustered Column), we can conclude that Noah Meier had the highest sales, and was able to achieve the sales 108% approx. of the target and exceeded the target by 8% approx.
-9. As we plotted the matrix for finding the most successful sales manager in each country on the basis of sales values, count of orders and customers, we found Benjamin Chen in Austria, Germany, Singapore & Switzerland AND Noah Meier in Australia, Denmark, Finland, France, India, Ireland, Italy, Norway, Spain & USA as the most successful sales manager.
-10. As we plotted line chart to understand the orders pattern, we found that February & November were the best for the company from sales standpoint because these months only have the higher order value amongst all months.
-11. In map, bubble size represents the count of order ID and tooltips represents the average order value. According to this chart, the largest country found is USA as it has most profitable and high performing markets. However, it was found that SPAIN has the highest average order value even with less number of orders. Customers here purchase frequently and are comfortable making high-end or bulk purchases. Add conditional formatting for bubble color to highlight orders with average order value <= 5000 in pink and >= 5000 in green using fx button under Format Visual -> Visual tab -> Bubbles -> Colors.
-12. By funnel chart, we can conclude that in all categories and considering both genders, out of overall 41.88% of customer’s who didn’t order, category E has the highest percentage due to high pricing, lack of product information or complicated logistics. If we speak of any particular gender, category E has the equal distribution and rest categories share a nominal difference.
-13.	By stacked column chart visual, we can conclude that the App is the order source from where the most customer orders occur across various countries.
-14.	From pie chart, we can say that customer category A has maximum male customers in India.
-15.	By area chart visual, we can say that customer category D is youngest on average as 53.03 years.
-16.	By column chart visual, it is found that customer category D has achieved the highest sales of 31,03,650.
-17.	By Bar chart visual, we can conclude that Category D has the maximum count of Sales POC of 119 within delta team.
-18.	We then Created a page 'Sales Targets' using import KPIs, button slicers and list slicer.
-19.	For Q&A features, visual as well as button in Insert tab are deprecated and replaced by Copilot.
-20.	To create a drill across report, create a page for country wise sales manager's sales and then scroll down in Visualizations pane, to enable Cross-report drill through for Customer Country data field. (Keep all countries selected) Then, go to map, hover over a particular country and then select Drill through to reach this new page.
-21.	For bookmarks, go to View tab, click Bookmarks and then in Bookmarks pane, add one for each team by select a particular team in Dashboard. Use view option to preview as slideshow.
-22.	Switch to mobile view for a particular page and create an optimized view for mobile users by limiting visuals so that relevant visuals are shown.
-23.	For roles, go to Modeling tab and select Manage roles. Add a role and its respective rules based on particular table's column value.
+4. Add a card with value as Eye Icon measure. (Will display insights using tooltips)
+5. Add a button slicer with Gender Image URL column as value. Remove title as well using Format visual -> General tab -> Title.
+6. Plotted a pie chart to visualize the target bucket with count of values which concludes that there are not any targets that were just met, targets were not met with a count of 37(40.22%) POCs or the targets were exceeded with a count of 55(59.78%) POCs.
+7. Plotted a column chart to visualize the total sales of each sales team and this concludes that Alpha team has the highest sales target of 3.7M.
+8. By Clustered column chart visual, you can see Valarie Nelson (SALES POC) was behind the target by $223,165.
+9. Sales Manager Target Completion table was created with columns as Sales Manager, Total Sales (sum of sales by POC), Total Target (sum of sales target), % Target Completion (total sales/total target). (DAX)
+10. By Combination Chart (Line & Clustered Column), we can conclude that Noah Meier had the highest sales, and was able to achieve the sales 108% approx. of the target and exceeded the target by 8% approx.
+11. As we plotted the matrix for finding the most successful sales manager in each country on the basis of sales values, count of orders and customers, we found Benjamin Chen in Austria, Germany, Singapore & Switzerland AND Noah Meier in Australia, Denmark, Finland, France, India, Ireland, Italy, Norway, Spain & USA as the most successful sales manager.
+12. As we plotted line chart to understand the orders pattern, we found that February & November were the best for the company from sales standpoint because these months only have the higher order value amongst all months.
+13. In map, bubble size represents the count of order ID and tooltips represents the average order value. According to this chart, the largest country found is USA as it has most profitable and high performing markets. However, it was found that SPAIN has the highest average order value even with less number of orders. Customers here purchase frequently and are comfortable making high-end or bulk purchases. Add conditional formatting for bubble color to highlight orders with average order value <= 5000 in pink and >= 5000 in green using fx button under Format Visual -> Visual tab -> Bubbles -> Colors.
+14. By funnel chart, we can conclude that in all categories and considering both genders, out of overall 41.88% of customer’s who didn’t order, category E has the highest percentage due to high pricing, lack of product information or complicated logistics. If we speak of any particular gender, category E has the equal distribution and rest categories share a nominal difference.
+15.	By stacked column chart visual, we can conclude that the App is the order source from where the most customer orders occur across various countries.
+16.	From pie chart, we can say that customer category A has maximum male customers in India.
+17.	By area chart visual, we can say that customer category D is youngest on average as 53.03 years.
+18.	By column chart visual, it is found that customer category D has achieved the highest sales of 31,03,650.
+19.	By Bar chart visual, we can conclude that Category D has the maximum count of Sales POC of 119 within delta team.
+20.	We then Created a page 'Sales Targets' using import KPIs, button slicers and list slicer.
+21.	For Q&A features, visual as well as button in Insert tab are deprecated and replaced by Copilot.
+22.	To create a drill across report, create a page for country wise sales manager's sales and then scroll down in Visualizations pane, to enable Cross-report drill through for Customer Country data field. (Keep all countries selected) Then, go to map, hover over a particular country and then select Drill through to reach this new page.
+23.	For bookmarks, go to View tab, click Bookmarks and then in Bookmarks pane, add one for each team by select a particular team in Dashboard. Use view option to preview as slideshow.
+24.	Switch to mobile view for a particular page and create an optimized view for mobile users by limiting visuals so that relevant visuals are shown.
+25.	For roles, go to Modeling tab and select Manage roles. Add a role and its respective rules based on particular table's column value.
+26.	Create a page with narrative or a text box inserted for insights and then link it to Eye Icon card in main Dashboard page.
+a. Set Up the Tooltip Page: Click blank space on the canvas/page (having insights), open the Format pane and expand Canvas settings. Set Type to Tooltip. In the Page information section, turn on Allow use as tooltip if it is not already enabled. Right-click the tooltip page tab and select Hide page.
+b. Connect the Tooltip to Eye Icon card: Return to main Dashboard page and select the card. Open the Format section of the Visualizations pane and expand Tooltips. Set Type to Report page and select your tooltip page from the Page dropdown. Hover over the card to test how the tooltip works.
 
 ## Key Insights
 1. No POC exactly met its target: 59.78% (55) exceeded it and 40.22% (37) fell short.
